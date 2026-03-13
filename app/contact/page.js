@@ -57,6 +57,10 @@ export default function ContactPage() {
                 </a>
               </Button>
             </div>
+
+            <p className="text-sm text-slate-600 border-t border-slate-200 pt-4">
+              Payment gateway registrant: Prince Kumar. It is registered in his name.
+            </p>
           </CardContent>
         </Card>
       </div>
